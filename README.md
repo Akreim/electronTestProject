@@ -1,12 +1,25 @@
 # tasky
-This is a task management app
+一个electron练习项目
 
+**1、删掉node_modules和package-lock.json**
+
+2、清理缓存
+
+```
+npm cache clean --force
+```
+
+3、很重要！！！！！
+
+```
 npm install phantomjs-prebuilt@2.1.16 --ignore-scripts
+```
 
+4、
+
+```
 npm install
+```
 
-# 博客地址：
+****
 
-入门Electron，手把手教你编写完整实用案例： https://juejin.cn/post/6974192432443293726
-
-Electron应用的打包和自动更新： https://juejin.cn/post/6980105328801087518
