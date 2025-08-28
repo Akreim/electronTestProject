@@ -29,6 +29,7 @@ app.on('ready', () => {
   })
   mainWindow.loadURL(`file://${__dirname}/src/main.html`)
   mainWindow.removeMenu()
+  mainWindow.webContents.openDevTools()
   tray = new Tray(iconPath)
   tray.setToolTip('Tasky')
   tray.on('click', () => {

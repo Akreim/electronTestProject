@@ -30,7 +30,7 @@ body{
   font-size: 24px;
   font-weight: bold;
   margin-bottom: 30px;
-  color: #31c27c;
+  color: #fa803f;
 }
 .nav-text{
  flex: 1;
@@ -44,7 +44,7 @@ body{
 }
 
 .nav-text>.item.nav-active{
-  background-color: #31c27c;
+  background-color: #fa803f;
   color: #fff;
 }
 
@@ -61,7 +61,7 @@ body{
   text-align: center;
   font-size: 24px;
   border-radius: 50%;
-  background-color: #31c27c;
+  background-color: #fa803f;
   color: #fff;
   margin-right: 10px;
 }
@@ -119,7 +119,7 @@ body{
   margin-left: 20px;
 }
 .submit-task{
-  background-color: #31c27c;
+  background-color: #fa803f;
   color: #fff;
   padding: 6px 15px;
   border-radius: 3px;
@@ -130,7 +130,7 @@ body{
 }
 
 .keep-times {
-  color: #31c27c;
+  color: #fa803f;
   margin:  0 4px;
 }
 
